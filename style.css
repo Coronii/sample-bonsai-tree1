@@ -1,0 +1,97 @@
+body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(to bottom,#dfe9f3,#ffffff);
+      }
+h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+      canvas {
+        width: 1000px;
+  height: 1000px;
+        border: 2px solid #444;
+        border-radius: 8px;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+        cursor: crosshair;
+          transition: transform 0.3s ease-in-out;
+
+      }
+      .canvas-container {
+        display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+        padding: 20px;
+      }
+
+      canvas:hover {
+        transform: scale(1.05);
+      }
+
+      .controls {
+  display: flex;
+  gap: 10px;
+    align-items: center;
+
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #0b7dda;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+label {
+    font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+#resetBtn {
+  background-color: #4CAF50;
+}
+
+#resetBtn:hover {
+  background-color: #45a049;
+}
+
+#pauseBtn {
+  background-color: #2196F3;
+}
+
+#pauseBtn:hover {
+  background-color: #0b7dda;
+}
+
+#colorPicker {
+  width: 50px;
+  height: 40px;
+  border: 2px solid #444;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#colorPicker:hover {
+  border-color: #0b7dda;
+}
